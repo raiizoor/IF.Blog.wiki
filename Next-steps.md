@@ -1,5 +1,6 @@
  - Make the page login workin
- - Fix try except
+ - Fix filtering
+ - Fix try except - OKAY
  - Improve frontend
  - Add more tests
  - Make documentation
