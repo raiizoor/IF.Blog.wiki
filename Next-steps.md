@@ -2,5 +2,5 @@
  - Fix filtering - Okay
  - Fix try except - OKAY
  - Improve frontend
- - Add more tests
- - Make documentation
+ - Add more tests - OKAY
+ - Make documentation -OKAY
